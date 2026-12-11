@@ -3,7 +3,17 @@ entries:
   mariadb-instance:
   - apiVersion: v2
     appVersion: "10.6"
-    created: "2026-09-02T16:32:22.295782238-07:00"
+    created: "2026-12-10T22:16:40.857600644-08:00"
+    description: MariaDB database
+    digest: eb80c33d246ce5ea8c8998844f27ec9bc89ab9436d76241fb12b448fd7e62e03
+    name: mariadb-instance
+    type: application
+    urls:
+    - https://taintedkernel.github.io/helm-charts/releases/mariadb-instance-0.2.1.tgz
+    version: 0.2.1
+  - apiVersion: v2
+    appVersion: "10.6"
+    created: "2026-12-10T22:16:40.856236988-08:00"
     description: MariaDB database
     digest: 7d3533915b25ebc1483a1bf3370b51e9864282e75e0b35a2739193db146bcee0
     name: mariadb-instance
@@ -16,7 +26,7 @@ entries:
       category: DeveloperTools
     apiVersion: v2
     appVersion: 0.38.4
-    created: "2026-09-02T16:32:22.304023051-07:00"
+    created: "2026-12-10T22:16:40.861329027-08:00"
     description: Helm chart for the sealed-secrets controller.
     digest: e5076ab421bea3c0012dfe1b5402d805a9e221a737413172dca50288e236ac95
     home: https://github.com/bitnami/sealed-secrets
@@ -35,4 +45,4 @@ entries:
     urls:
     - https://taintedkernel.github.io/helm-charts/releases/sealed-secrets-2.19.1.tgz
     version: 2.19.1
-generated: "2026-09-02T16:32:22.290507707-07:00"
+generated: "2026-12-10T22:16:40.854537137-08:00"
